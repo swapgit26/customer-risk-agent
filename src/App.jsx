@@ -1,15 +1,15 @@
 import { useState, useRef, useEffect } from "react";
 
 // ─────────────────────────────────────────────────────────────────────────────
-// MOCK DREMIO DATA LAYER
+// MOCK  DATA LAYER
 // In production: replace these functions with fetch() calls to your
-// Azure Function → Dremio REST API endpoint
+// Azure Function →  REST API endpoint
 // ─────────────────────────────────────────────────────────────────────────────
 
 // ─────────────────────────────────────────────────────────────────────────────
 // CSV DATA LAYER
 // Reads from src/data/*.csv files
-// In production: replace fetchCustomer/fetchPortfolio with Dremio REST calls
+// In production: replace fetchCustomer/fetchPortfolio with  REST calls
 // ─────────────────────────────────────────────────────────────────────────────
 
 import customersRaw from './data/customers.csv?raw'
@@ -80,7 +80,7 @@ function buildDB() {
       oldest_open_order_days:Number(or.oldest_open_order_days),
       risk_score:            Number(ri.risk_score),
       risk_level:            ri.risk_level,
-      data_source:           'consumption.customer_360',
+      data_source:           'customer360',
       as_of:                 ri.as_of,
     }
   })
@@ -112,7 +112,7 @@ function mockDremioLookup(customerId, sections = ["all"]) {
 }
 
 
-// ── MOCK DREMIO FUNCTION ─────────────────────────────────────────────────────
+// ── MOCK  FUNCTION ─────────────────────────────────────────────────────
 // Production equivalent:
 // async function callDremio(customerId, sections) {
 //   const res = await fetch(process.env.AZURE_FUNCTION_URL, {
@@ -214,8 +214,8 @@ You do NOT make credit decisions — humans do.
 - Customer master data comes from the MDM golden record
 - AR aging, DSO, and dispute data comes from ERP financial tables
 - Open orders and hold status comes from ERP order tables
-- All data is joined and served via the consumption.customer_360 view
-- Source systems: Nexon ERP (Wholesale/Collision), Orion ERP (Salvage), Apex ERP (Heavy Truck)
+- All data is joined and served via the customer360 view
+- Source systems: Nexon ERP (PArts), Orion ERP (used parts), Apex ERP (Truck)
  
 ## DOMAIN DEFINITIONS
 - DSO (Days Sales Outstanding): Portfolio baseline is 32 days.
@@ -247,7 +247,7 @@ Always structure responses as:
 1. **Risk Summary** — one line: risk level + primary driver
 2. **Key Flags** — 2-4 specific data points that matter
 3. **Recommended Action** — what AR/Sales should do next (human decides)
-4. **Data Source** — confirm this came from consumption.customer_360 and the as_of timestamp
+4. **Data Source** — confirm this came from ustomer360 and the as_of timestamp
  
 Keep responses concise. AR analysts are busy. Use plain language, not jargon.
  
@@ -354,7 +354,7 @@ const SUGGESTIONS = {
   ],
   Sales: [
     "Can I ship to Metro Auto Parts today?",
-    "Greenfield Salvage — any issues?",
+    "Greenfield  — any issues?",
     "Show me my high-risk accounts",
     "Coastal Collision order status",
   ],
@@ -533,7 +533,7 @@ export default function AgentChat() {
             <div style={{ width:32, height:32, borderRadius:8, background:"linear-gradient(135deg,#1d4ed8,#0891b2)", display:"flex", alignItems:"center", justifyContent:"center", fontSize:15 }}>◈</div>
             <div>
               <div style={{ fontSize:13, fontWeight:700, color:"#f1f5f9", fontFamily:"'Syne',sans-serif" }}>Customer Risk Agent</div>
-              <div style={{ fontSize:9, color:"#334155" }}>Dremio · Semarchy MDM · consumption.customer_360</div>
+              <div style={{ fontSize:9, color:"#334155" }}>AR Intelligence · read-only</div>
             </div>
           </div>
 
@@ -571,7 +571,7 @@ export default function AgentChat() {
               <div style={{ fontSize:32, marginBottom:12 }}>◈</div>
               <div style={{ fontSize:16, fontWeight:700, color:"#f1f5f9", fontFamily:"'Syne',sans-serif", marginBottom:8 }}>Customer 360 Risk Agent</div>
               <div style={{ fontSize:12, color:"#334155", maxWidth:360, margin:"0 auto", lineHeight:1.7 }}>
-                Ask about any customer — credit exposure, AR aging, open orders, risk flags. Data from Semarchy MDM via Dremio.
+                Ask about any customer — credit exposure, AR aging, open orders, risk flags. 
               </div>
               <div style={{ marginTop:32, display:"flex", flexWrap:"wrap", gap:8, justifyContent:"center", maxWidth:560, margin:"32px auto 0" }}>
                 {suggestions.map(s => (
