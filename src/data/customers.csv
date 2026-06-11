@@ -1,0 +1,21 @@
+customer_id,name,city,segment,erp_source,account_manager,status,mso_group,customer_since,annual_revenue_usd,primary_contact,locations,region
+C-10001,Vantex Auto Supply,Memphis TN,Wholesale,Nexon ERP,M. Caldwell,ACTIVE,,2016,3200000,Tom Briggs CFO,2,South Central
+C-10002,Ironclad Collision Works,Indianapolis IN,Collision,Nexon ERP,P. Sharma,ACTIVE,,2018,5600000,Rachel Yoon VP Finance,3,Midwest
+C-10003,Ridgeline Salvage Co,Columbus OH,Salvage,Orion ERP,D. Hayward,ACTIVE,,2019,980000,Dan Hoover Owner,1,Midwest
+C-10004,Titan Fleet Services,Kansas City MO,Heavy Truck,Apex ERP,R. Kimura,ACTIVE,,2017,9100000,Bruce Tanner Controller,5,South Central
+C-10005,Nexbridge Collision (Stratton MSO),Nashville TN,Collision,Nexon ERP,P. Sharma,ONHOLD,Stratton Group,2014,22400000,Lisa Park VP Finance,18,Southeast
+C-10006,Bayou Auto Recyclers,Birmingham AL,Salvage,Orion ERP,D. Hayward,ACTIVE,,2021,760000,Mike Watts Owner,1,Southeast
+C-10007,Crestline Parts Depot,St. Louis MO,Wholesale,Nexon ERP,M. Caldwell,ACTIVE,,2015,6800000,Gary Chen CFO,4,Midwest
+C-10008,Coastal Collision (Harmon MSO),San Diego CA,Collision,Nexon ERP,P. Sharma,ACTIVE,Harmon Group,2016,14200000,Nancy Wu Director Finance,11,West
+C-10009,Pinnacle Truck Parts,Raleigh NC,Heavy Truck,Apex ERP,R. Kimura,ACTIVE,,2019,4400000,Steve Marsh Controller,3,Southeast
+C-10010,Blue Ridge Auto Recycling,Asheville NC,Salvage,Orion ERP,D. Hayward,ACTIVE,,2020,640000,Carol Jones Owner,1,Southeast
+C-10011,Meridian Auto Group,Chicago IL,Wholesale,Nexon ERP,M. Caldwell,ONHOLD,,2013,18600000,Paul Novak CFO,7,Midwest
+C-10012,Summit Collision Center,Denver CO,Collision,Nexon ERP,P. Sharma,ACTIVE,,2018,7200000,Amy Torres VP Finance,5,West
+C-10013,Longhaul Heavy Truck Co,Houston TX,Heavy Truck,Apex ERP,R. Kimura,ACTIVE,,2016,11800000,Frank Okafor Controller,6,South Central
+C-10014,Lakeview Parts Supply,Milwaukee WI,Wholesale,Nexon ERP,M. Caldwell,ACTIVE,,2017,2800000,Jean Kowalski CFO,2,Midwest
+C-10015,Cardwell Collision (Stratton MSO),Louisville KY,Collision,Nexon ERP,P. Sharma,ACTIVE,Stratton Group,2015,16900000,Mark Simmons VP Finance,13,Southeast
+C-10016,Sonoran Salvage LLC,Phoenix AZ,Salvage,Orion ERP,D. Hayward,ACTIVE,,2020,1120000,Rosa Mendez Owner,2,West
+C-10017,Greatlake Auto Distributors,Cleveland OH,Wholesale,Nexon ERP,M. Caldwell,ACTIVE,,2016,4100000,Bill Patterson CFO,3,Midwest
+C-10018,Appalachian Fleet Parts,Knoxville TN,Heavy Truck,Apex ERP,R. Kimura,ONHOLD,,2017,8700000,Dale Hicks Controller,4,Southeast
+C-10019,Suncoast Collision Works,Orlando FL,Collision,Nexon ERP,P. Sharma,ACTIVE,,2019,6300000,Sandra Lee VP Finance,4,Southeast
+C-10020,Northstar Auto Recycling,Minneapolis MN,Salvage,Orion ERP,D. Hayward,ACTIVE,,2021,890000,Chris Olson Owner,1,Midwest
